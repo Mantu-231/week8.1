@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="books.xsl"?>
+
+<books xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="books.xsd">
+
+    <book>
+        <title>Computer Networks</title>
+        <author>Andrew S. Tanenbaum</author>
+        <isbn>9780132126953</isbn>
+        <publisher>Pearson</publisher>
+        <edition>5</edition>
+        <price>750.00</price>
+    </book>
+
+    <book>
+        <title>Operating System Concepts</title>
+        <author>Abraham Silberschatz</author>
+        <isbn>9781118063330</isbn>
+        <publisher>Wiley</publisher>
+        <edition>9</edition>
+        <price>820.00</price>
+    </book>
+
+</books>
